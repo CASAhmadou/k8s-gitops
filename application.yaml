@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<votre-compte>/k8s-gitops.git
+    repoURL: https://github.com/CASAhmadou/k8s-gitops.git
     targetRevision: main
     path: charts/monapp
     helm:
